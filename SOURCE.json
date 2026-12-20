@@ -1,0 +1,42 @@
+{
+  "commit": "67e89ae885dfde4cbc2865412297cd4934e3d0ad",
+  "dependencies": {
+    "lvglGitCommit": "c016f72d4c125098287be5e83c0f1abed4706ee5",
+    "openuiLangCore": "1.3.0",
+    "zod": "4.6.7"
+  },
+  "gitBlobByPath": {
+    "LICENSE": "10230a535bf7d3671c104fe46e534de51680eec5",
+    "Makefile": "e72bced5ce67f795ad7cfa447fe2b98efeff2379",
+    "compatibility.test.mjs": "8df610688507d10e9382c4523c1630c0596d66e0",
+    "demo.mjs": "07b2d92e4f411437cbb22326cc993fc083394972",
+    "examples/renderer-judge/stream.oui": "2a5bc1ee1507926fa1283cd2cd4926faf62dd759",
+    "examples/ship-it.oui": "40c9df3e325ef5f845671fc605499e8f68d77811",
+    "live.mjs": "88681bbf66b6bbe6c9acc90832ffcc4cfe16779a",
+    "live.test.mjs": "1240715f158c01a57e9141b7aff1fb040223fd36",
+    "lv_conf.h": "f24924f59d61dcfce31ce54ad1da045f2d3b0c71",
+    "native-layout.mjs": "2cb5a7675574452719102547c6e73b9d10578305",
+    "native-live.mjs": "27506e61458be2991756b6dd81fbff098f4c5d04",
+    "native-smoke.mjs": "89dbd8e251e4e51034c4da6114cb8f1b8583fd42",
+    "package-lock.json": "10c7a3ba67515153c3fdaecb805a75fbf9f5ea70",
+    "package.json": "2837c9701bc00ac48d70d6065484fab2469a8687",
+    "panel.cpp": "291143e7f9c9ad74a7fe0d35225a72433a9ad7cc",
+    "renderer.mjs": "8db95ad2a432ada95cf0a65103f5f471c97043e5",
+    "renderer.test.mjs": "bea88ac882fbc338d14f50347e758397b23f700f",
+    "sdk/hosts/framebuffer.hpp": "7de6994c1fd81fa72a80ec0f6c6d919e8eed6e5c",
+    "sdk/include/spectre/bridge.hpp": "a81a3d06cd4e2cd5821e25192435778a53fbd8e3",
+    "sdk/include/spectre/panel.hpp": "772abcac5b07ab6d59615a5553fd77e8ec9cb5e1",
+    "sdk/src/bridge.cpp": "b8b300241168cb7e345b8b7614c8373b436fc79f",
+    "sdk/src/panel.cpp": "2989ca244cba4c2a812e890001ba7ead84d24b77",
+    "tools/renderer-judge/desktop.mjs": "c60ff68c9f64d64515ae7ff7d84e5b6f9adcd00b",
+    "tools/renderer-judge/judge-stream.test.mjs": "8608462fc5bf88467fb6228ab9de3cd764de4e7e",
+    "tools/renderer-judge/stream.mjs": "8caf0475b9512bb0092a81f415c895eaea1cf45e"
+  },
+  "transformations": {
+    "Makefile": "Exclude 128x64/mono targets and install LVGL from the verified immutable release commit.",
+    "README.md": "Renderer-only release instructions.",
+    "THIRD_PARTY_NOTICES.md": "Dependency licenses and official example attribution.",
+    "package.json": "Exclude unrelated device setup script; add MIT metadata."
+  },
+  "tree": "e56ca70b956e665e3086bd952a73e0fbbe030536"
+}

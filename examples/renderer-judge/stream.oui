@@ -1,0 +1,5 @@
+root = Panel("WORKBENCH AIR", [metric, control, action, chart])
+metric = Readout("AIRFLOW", 42, "%")
+control = Level("Target airflow", 42)
+action = Apply("Apply to simulator")
+chart = History("RECENT READINGS", [17, 26, 28, 48, 56, 67, 63, 78])
